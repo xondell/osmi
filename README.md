@@ -85,7 +85,7 @@ TELEGRAM_CHAT_ID=
 ```bash
 git clone https://github.com/xondell/osmi.git
 cd osmi
-npm install
+npm ci
 npm run dev
 ```
 
@@ -146,3 +146,16 @@ Run `npm run lint` and `npm run build` after changes. Then review all three loca
 **osmi — digital presence built for the way discovery works now.**
 
 </div>
+
+## Command reference for this checkout
+
+Install dependencies with `npm ci` from the repository root. The commands below are declared in the checked-in manifest.
+
+| Command | Runs |
+| --- | --- |
+| `npm run dev` | `next dev` |
+| `npm run build` | `next build` |
+| `npm run start` | `next start` |
+| `npm run lint` | `eslint` |
+
+No automated test script is declared in this package; build/lint commands do not replace interaction checks.
